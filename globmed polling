@@ -19,7 +19,7 @@
 
 
 
-
+curl -i -X POST "http://192.168.150.64:8060/api/member-validation" -H "Content-Type: application/json" -d "{\"tenantId\":\"6\",\"tenantName\":\"KIMSHEALTH Hospital, UMM AI Hassam\",\"payorId\":\"195\",\"payorName\":\"Globemed\",\"url\":\"https://i-care.globemedbahrain.com:8034/Index.cfm#\",\"username\":\"KIMH\",\"password\":\"KIMH\",\"tpaMembershipId\":\"17325038\",\"apiEnabled\":false,\"isCorporateOrOrg\":true,\"appClientId\":null,\"skipAccess\":null,\"hospitalCode\":null,\"corporateOrOrg\":true,\"dateOfAdmission\":null,\"memberName\":null,\"memberDOB\":null,\"claimAmount\":null,\"treatmentType\":null,\"hospitalName\":null,\"type\":null,\"captchaToken\":null}"
 
 
 
