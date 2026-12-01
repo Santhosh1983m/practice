@@ -2,3 +2,7 @@
 
 
 {"tpaName":"Globemed","url":"https://i-care.globemedbahrain.com:8034/Index.cfm#","userName":"KIMH","password":"KIMH","requestType":"PREAUTH","tpaOrgId":195,"tenantId":"6","hospitalCode":"KHH","payorName":null,"captchaRequired":false,"otpRequired":false,"captcha":null,"cookie":null,"hiddenData":null,"batchInitTime":"01-12-2026 16:20:57","batchStartTime":null,"batchEndTime":null,"pollingRequestType":null,"responseType":null,"preauthid":null,"alNumber":null,"memberid":null,"oldUrl":null,"oldUsername":null,"oldPassword":null,"cutOffDate":null,"downloadDocuments":null,"tenantName":"KIMSHEALTH Hospital, UMM AI Hassam","caseCount":1}
+
+
+
+{"tenantId":"6","tenantName":"KIMSHEALTH Hospital, UMM AI Hassam","payorId":"195","payorName":"Globemed","url":"https://i-care.globemedbahrain.com:8034/Index.cfm#","username":"KIMH","password":"KIMH","tpaMembershipId":"17325038","apiEnabled":false,"isCorporateOrOrg":true,"appClientId":null,"skipAccess":null,"hospitalCode":null,"corporateOrOrg":true,"dateOfAdmission":null,"memberName":null,"memberDOB":null,"claimAmount":null,"treatmentType":null,"hospitalName":null,"type":null,"captchaToken":null}
