@@ -1,0 +1,5 @@
+SELECT *
+FROM public.member_validation_log
+WHERE created_at >= CURRENT_DATE - INTERVAL '7 days'
+  AND created_at < CURRENT_DATE
+ORDER BY id DESC;
