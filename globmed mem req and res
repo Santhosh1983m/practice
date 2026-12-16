@@ -1,0 +1,9 @@
+{"tenantId":"5","tenantName":"Royal Bahrain Hospital , Salmaniya","payorId":"195","payorName":"Globemed","url":"https://i-care.globemedbahrain.com:8034/Index.cfm#","username":"RBH-CD","password":"Claims@777","tpaMembershipId":"17373685","apiEnabled":false,"isCorporateOrOrg":true,"appClientId":null,"skipAccess":null,"hospitalCode":null,"corporateOrOrg":true,"dateOfAdmission":null,"memberName":null,"memberDOB":null,"claimAmount":null,"treatmentType":null,"hospitalName":null,"type":null,"captchaToken":null}
+
+
+
+
+
+
+
+{"result":null,"code":"404","message":"Benefits The provider is not part of the coverage network","status":"Failed","statusCode":"404"}
